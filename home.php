@@ -17,7 +17,7 @@ require_once 'admin/controller/koneksi.php';
 // Mengecek apakah session 'id' kosong (belum login atau session habis)
 if (empty($_SESSION['id'])) {
 	// Jika belum login, arahkan pengguna ke halaman logout (biasanya akan diarahkan ke login page lagi)
-	header('Location: keluar.php');
+	header('Location: ?page=keluar.php');
 }
 ?>
  

@@ -13,7 +13,7 @@ $dataNavbar = mysqli_fetch_assoc($queryNavbar);
     <!-- nav bar -->
     <div class="w-100 mb-4 d-flex">
       <a class="navbar-brand mx-auto mt-2 flex-fill text-center" href="./index.html">
-        <img src="" id="logo" style="width: 50px" class="navbar-brand-img brand-sm">
+        <img src="https://lspmi.co.id/img/Logo%20lspmi.jpeg" id="logo" style="width: 50px" class="navbar-brand-img brand-sm">
       </a>
     </div>
     <ul class="navbar-nav flex-fill w-100 ">
@@ -59,7 +59,7 @@ $dataNavbar = mysqli_fetch_assoc($queryNavbar);
         </a>
       </li>
       <li class="nav-item w-100">
-        <a class="nav-link" href="?page=assesment-diikuti/assesment-diikuti">
+        <a class="nav-link" href="?page=List-assesment-diikuti/list-jadwal-diikuti">
           <i class="fe fe-book-open fe-16"></i>
           <span class="ml-3 item-text">Assesment Diikuti</span>
         </a>

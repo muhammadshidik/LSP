@@ -33,7 +33,8 @@ if (empty($_SESSION['id'])) {
   <meta name="description" content="">
   <meta name="author" content="">
   <link rel="icon" href="favicon.ico">
-  <title>Beranda</title>
+  <title>LSP Media Informatika</title>
+  <link rel="icon" type="image/png" sizes="16x16" href="https://lspmi.co.id/assets/images/icon.png">
   <?php include 'admin/inc/css.php' ?>
 </head>
 
@@ -63,8 +64,11 @@ if (empty($_SESSION['id'])) {
       <!-- end konten utama -->
       <!-- .container-fluid -->
       <?php include 'admin/inc/container.php' ?>
+       <!-- footer -->
+      <?php include 'admin/inc/footer.php'?>
     </main>
     <!-- main -->
+    
   </div>
   <!-- .wrapper -->
   <?php include 'admin/inc/js.php' ?>

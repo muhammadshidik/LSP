@@ -35,7 +35,6 @@ $result = mysqli_query($config, $query);
                 <tbody>
                     <?php
                     $no = 1;
-
                     // Query data assessment
                     $query = "SELECT * FROM assessment ORDER BY id DESC";
                     $result = mysqli_query($config, $query);
@@ -51,14 +50,14 @@ $result = mysqli_query($config, $query);
                                 <td><?= date('d-m-Y', strtotime($row['tanggal_ujian'])) ?></td>
                                 <td><?= $row['lokasi_ujian'] ?></td>
                                 <td>
-                                <div class="button-action my-3">
-                                    <a href="?page=tambah-assesment&edit=<?php echo $result['id'] ?>">
-                                        <button class="btn btn-info btn-sm "> Edit
+                                <div class="button-action my-3" style="margin-right: 20px;">
+                                    <a href="?page=daftar-assesment/tambah-assesment&edit=<?= $row['id'] ?>">
+                                        <button class="btn btn-info btn-sm mb-2" > <i class="fe fe-edit fe-16"></i> Edit
                                         </button>
                                     </a>
                                     <a onclick="return confirm ('Apakah anda yakin akan menghapus data ini?')"
-                                        href="?page=tambah-assesment&delete=<?php echo $result['id'] ?>">
-                                        <button class="btn btn-danger btn-sm">
+                                        href="?page=daftar-assesment/tambah-assesment&delete=<?= $row['id'] ?>">
+                                        <button class="btn btn-danger btn-sm"><i class="fe fe-trash fe-16"></i>
                                            Hapus
                                         </button>
                                     </a>
